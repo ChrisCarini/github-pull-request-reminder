@@ -38,7 +38,7 @@
     "node-fetch": "^3.3.2"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@typescript-eslint/parser": "^8.74.0",
     "@vercel/ncc": "^0.45.0",
     "eslint": "^10.16.0",
